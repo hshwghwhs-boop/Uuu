@@ -25,10 +25,10 @@ from telegram.ext import (
 # ══════════════════════════════════════════════════════════
 #  ★  YAHAN APNA TOKEN DAALO  ★
 # ══════════════════════════════════════════════════════════
-BOT_TOKEN = os.getenv("BOT_TOKEN", "9035580574:AAHYiVL5RVY4kJsO_wPW5gqkf-KXlpuTwz8")
+BOT_TOKEN = os.getenv("BOT_TOKEN", ":9168397210:AAHi6IkGfjRdUVkZDwf9ZK6WvhJgAkmHoJo")
 
 # ★  PASSWORD — koi bhi /start kare, pehle yeh dena hoga  ★
-MASTER_PASSWORD = os.getenv("MASTER_PASSWORD", "king1234")
+MASTER_PASSWORD = os.getenv("MASTER_PASSWORD", "9168397210:AAHi6IkGfjRdUVkZDwf9ZK6WvhJgAkmHoJo")
 # ══════════════════════════════════════════════════════════
 
 CONFIG_FILE = Path(__file__).parent / "config.json"
